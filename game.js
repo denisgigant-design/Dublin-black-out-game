@@ -4649,7 +4649,7 @@ void main(){
   if(uFx.w>0.){float d=vnoise(vO.xy*11.)*.6+.4*vnoise(vO.zy*23.);if(d<uFx.w)discard;}
  #else
   float metal=f.a;s.skin=0.;
-  alb*=mix(vec3(1.),uTintA,vMask.r)*mix(vec3(1.),uTintB,vMask.g)*mix(vec3(1.),uTintC,vMask.b);glow+=alb*uFx.z*vMask.r;
+  alb*=mix(vec3(1.),uTintA,vMask.r)*mix(vec3(1.),uTintB,vMask.g)*mix(vec3(1.),uTintC,vMask.b)*mix(vec3(1.),uGlow.rgb/max(.001,max(uGlow.r,max(uGlow.g,uGlow.b))),vMask.a*.9);glow+=alb*uFx.z*vMask.r;
   #ifdef FORGE
   forge(alb,s.rough,metal,glow,s.N,vMask,vO,s.V,G);
   #endif
