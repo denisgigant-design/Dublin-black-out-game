@@ -110,11 +110,11 @@ html.fetching body>:not(#fetching){display:none!important}
   const urls=new Map()
   const bytes=path=>{const [i,at,length]=index[path];return data[i].slice(at,at+length)}
   const url=path=>{const name=path.split('?')[0];if(!urls.has(name))urls.set(name,URL.createObjectURL(new Blob([bytes(name)],{type:index[name][3]})));return urls.get(name)}
-  window.BlackoutFile=Object.freeze({url,bytes,download(){},zip:false,app:{"build": "93f6e776", "icon": "app/icon-192.png"},link:typeof window.claude?.use==='function'?"":''})
+  window.BlackoutFile=Object.freeze({url,bytes,download(){},zip:false,app:{"build": "d9336f15", "icon": "app/icon-192.png"},link:typeof window.claude?.use==='function'?"":''})
   const sheet=document.createElement('style')
   sheet.textContent=css.replace(/url\((\/[^)]+)\)/g,(_,src)=>'url("'+url(src)+'")')
   document.head.append(sheet)
-  const game=document.createElement('script');game.src='game.js'+"?v=d3da7465"
+  const game=document.createElement('script');game.src='game.js'+"?v=3a280b18"
   game.onload=()=>{document.documentElement.classList.remove('fetching');box.remove();dispatchEvent(new Event('resize'))}
   game.onerror=()=>fail();document.body.append(game)
  }).catch(()=>fail())

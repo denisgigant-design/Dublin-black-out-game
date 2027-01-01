@@ -45,6 +45,49 @@
    "purpose": "maskable"
   }
  ],
- "screenshots": [],
+ "screenshots": [
+  {
+   "src": "app/shot-1-dragons-from-round-10.jpg",
+   "type": "image/jpeg",
+   "sizes": "1600x740",
+   "form_factor": "narrow",
+   "label": "Dragons from round 10"
+  },
+  {
+   "src": "app/shot-2-hold-the-street-with-friends.jpg",
+   "type": "image/jpeg",
+   "sizes": "1600x740",
+   "form_factor": "narrow",
+   "label": "Hold the street with friends"
+  },
+  {
+   "src": "app/shot-3-three-real-Dublin-streets.jpg",
+   "type": "image/jpeg",
+   "sizes": "1600x740",
+   "form_factor": "narrow",
+   "label": "Three real Dublin streets"
+  },
+  {
+   "src": "app/shot-1-dragons-from-round-10.jpg",
+   "type": "image/jpeg",
+   "sizes": "1600x740",
+   "form_factor": "wide",
+   "label": "Dragons from round 10"
+  },
+  {
+   "src": "app/shot-2-hold-the-street-with-friends.jpg",
+   "type": "image/jpeg",
+   "sizes": "1600x740",
+   "form_factor": "wide",
+   "label": "Hold the street with friends"
+  },
+  {
+   "src": "app/shot-3-three-real-Dublin-streets.jpg",
+   "type": "image/jpeg",
+   "sizes": "1600x740",
+   "form_factor": "wide",
+   "label": "Three real Dublin streets"
+  }
+ ],
  "prefer_related_applications": false
 }
